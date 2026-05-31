@@ -1,0 +1,10 @@
+{
+  "name": "eco-audit-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/index.html",
+    "lint": "echo 'No linting needed for standalone HTML'",
+    "dev": "npx -y serve -p 3000 ."
+  }
+}
